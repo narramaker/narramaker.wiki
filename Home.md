@@ -12,6 +12,8 @@ PowerPoint でナレーション・アニメーション付きの動画作成を
 - コンテンツの出力形式: pptm、ppsx、mp4
 - MP4再生アプリ、または PowerPoint のみでコンテンツ再生
  
+  [デモ動画を見る](https://1drv.ms/v/c/b26f5c295e3dea90/IQDbRc1YiINJRbewGne-G7ZvATvBrGdtaeSk_L7Wwv7Tgkg?e=rhRqy8)
+
 ## 現在の公開内容
 
 - `NarraMaker.ppam`（PowerPointアドイン形式）
