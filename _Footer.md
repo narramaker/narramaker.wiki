@@ -1,0 +1,1 @@
+Copyright All reserved NarraMaker 2026
