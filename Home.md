@@ -13,6 +13,7 @@ PowerPoint でナレーション・アニメーション付きの動画作成を
 - MP4再生アプリ、または PowerPoint のみでコンテンツ再生
 
   <a href="https://www.youtube.com/embed/jkz2aWPuZdI?autoplay=1" target="_blank">デモ動画を見る（YouTube）</a>
+  ミュート状態で再生されます。ミュートを解除すると音声ナレーションを聞くことができます。
 <br>
 <br>
 
