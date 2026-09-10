@@ -1,9 +1,116 @@
-# 📘 **NarraMaker** ヘルプ
-
 ## 書きかけのサンプル動画付きヘルプ
+---
+# 📚 目次（索引）
 
+## 1. 共通  
+- コメント  
+- ブロックコメント
 
-# 📘 **NarraMaker** ディレクティブヘルプ
+## 2. 音声合成設定  
+- #engine  
+- #port  
+- #speaker  
+- #speed  
+- #tempoDynamics  
+- #pitch  
+- #volume  
+- #preGap  
+- #postGap
+
+## 3. ナレーション  
+- #speech  
+- #cc  
+- #quiet
+
+## 4. アニメーションポインター  
+- #p  
+- #pDef  
+- #pHide  
+- 行頭ポインター  
+- 行中ポインター
+
+## 5. アニメーション効果  
+- #show  
+- #hide  
+- #anim  
+- #motion  
+- #motionIn  
+- #motionOut  
+- #slideIn  
+- #slideOut
+
+## 6. マルチメディア  
+- #se  
+- #play  
+- #playWith  
+- #playPause
+
+## 7. 再生制御  
+- #parallel / #endParallel  
+- #concatSpeech / #endconcatSpeech  
+- #divSpeech / #enddivSpeech
+
+## 8. パラメーター仕様  
+- 遅延（delay）  
+- 期間（duration）  
+- トリガー（trigger）  
+- 移動元オプション（hideFrom / keepFrom）  
+- 移動先オプション（hideTo）  
+- サイズオプション（keepSize）  
+- 方向（Left / Right / Up / Down）
+
+---
+
+# 🧩 パラメーター仕様（正規化）
+
+## 遅延（delay）
+アニメーション開始までの待機時間。  
+- **0〜59 秒**  
+- **小数第 3 位まで指定可能**（例：`0.125`）
+
+## 期間（duration）
+アニメーションの再生時間。  
+- **0〜59 秒**  
+- **小数第 3 位まで指定可能**
+
+## トリガー（trigger）
+アニメーション開始条件。
+
+| 値 | 意味 |
+|---|---|
+| `After` | 直前のアニメーション終了後に実行 |
+| `With` | 直前の動作と同時に実行 |
+| `Click` | ユーザークリックで実行 |
+| 省略 | ディレクティブごとのデフォルト値 |
+
+## 移動元オプション（#motion）
+| オプション | 意味 |
+|---|---|
+| `hideFrom` | 非表示状態でアニメーション開始 |
+| `keepFrom` | 終了時に非表示にしない |
+| 省略 | 表示状態で開始し、終了時に非表示にする |
+
+## 移動先オプション（#motion）
+| オプション | 意味 |
+|---|---|
+| `hideTo` | 終了時に非表示にする |
+| 省略 | 非表示にしない |
+
+## サイズオプション
+| オプション | 意味 |
+|---|---|
+| `keepSize` | サイズを変更しない |
+| 省略 | サイズを変更する |
+
+## 方向（#slideIn / #slideOut）
+| 値 | 意味 |
+|---|---|
+| `Left` | 左方向 |
+| `Right` | 右方向 |
+| `Up` | 上方向 |
+| `Down` | 下方向 |
+
+---
 
 ## 基本構文例
 
