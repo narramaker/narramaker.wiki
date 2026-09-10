@@ -1,7 +1,3 @@
-# NarraMaker 手動インストールガイド
-
----
-
 ## 概要
 
 NarraMaker を手動で PowerPoint にインストールする手順です。  
