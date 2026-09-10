@@ -14,7 +14,8 @@ PowerPoint でナレーション・アニメーション付きの動画作成を
 
 ## デモ動画
 - <a href="https://www.youtube.com/watch?v=wjNBhLw1EKc?autoplay=1&mute=1&cc_load_policy=3&cc_lang_pref=un" target=_blank>デモ動画を見る（YouTube）</a>  
-  ミュート状態で再生されます。ミュートを解除すると音声ナレーションを聞くことができます。
+  音声が再生されます。ご注意ください。
+
 <br>
 <br>
 
