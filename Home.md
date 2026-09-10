@@ -11,8 +11,10 @@ PowerPoint でナレーション・アニメーション付きの動画作成を
 - PowerPointアニメーションとの統合
 - コンテンツの出力形式: pptm、ppsx、mp4
 - MP4再生アプリ、または PowerPoint のみでコンテンツ再生
- 
-  [デモ動画を見る](https://www.youtube.com/embed/jkz2aWPuZdI?autoplay=1)
+
+  <a href="https://www.youtube.com/embed/jkz2aWPuZdI?autoplay=1" target="_blank">デモ動画を見る（YouTube）</a>
+<br>
+<br>
 
 ## 現在の公開内容
 
