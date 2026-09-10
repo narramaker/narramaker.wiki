@@ -16,6 +16,9 @@ PowerPoint でナレーション・アニメーション付きの動画作成を
 - <a href="https://www.youtube.com/watch?v=wjNBhLw1EKc?autoplay=1&mute=1&cc_load_policy=3&cc_lang_pref=un" target=_blank>デモ動画を見る（YouTube）</a> &nbsp;&nbsp;音声が再生されます。ご注意ください。
 
 <br>
+
+## ダウンロード
+- [Download](https://github.com/narramaker/narramaker/releases/#release-v2.6.1.13)
 <br>
 
 ## 現在の公開内容
