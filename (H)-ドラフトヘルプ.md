@@ -70,7 +70,7 @@
 4. 話速などの調整項目を設定 (必要な場合)  
 
 5. **[保存]** ボタン  
-<br>
+
 > [!WARNING]  
 > - **[保存]** は、設定内容をプレゼンテーションの中に埋め込みます。プレゼンテーションファイルの保存は行いません。
 
@@ -93,12 +93,14 @@
 > - **[生成]** ボタンを押すと、保存とアニメーション生成が同時に実行されます。  
 > - 右上の **[+] [-]** ボタンで文字サイスを変更できます。
 
+<br><br>
+
 ## 2.2 音声合成の実行（アニメーション生成）
-1. リボンの **[アニメーション生成]** を押します。  
-  ⇒ ｢NarraMaker 音声生成｣ダイアログが表示されます。  
-2. オレンジ色の **[生成する]** ボタンを押します。  
-  ⇒ 音声合成アプリを使った合成処理が開始します。  
-  ⇒ 進捗を眺めながら終わるのを待ちます。
+1. 音声生成ダイアログを開く ... リボン **[アニメーション生成]** を押下
+
+2. 音声合成を開始する ... オレンジ色の **[生成する]** ボタンを押下  
+  
+3. 進捗を眺めながら終わるのを待つ
 
 > [!NOTE]  
 > スライドノート内のテキストが音声合成済みの場合は、｢NarraMaker 音声生成｣ダイアログは表示されません。
@@ -118,8 +120,6 @@
 >   - 音声合成モデルや話速などの調整を色々試したい  
 
 <br><br>
-
-
 
 # 3. 調整
 ## 3.1 自然な読み上げにするための工夫
@@ -205,3 +205,26 @@
 - SharePoint/Teams上のプレゼンテーションファイル
 - 読み取り専用モードのプレゼンテーションファイル
 
+<img width="503" height="80" alt="ribbon_add_pointer" src="https://github.com/user-attachments/assets/b95f2c1d-4b6c-4af9-bfe4-e7b299883b25" />
+<img width="503" height="80" alt="ribbon_cancellation_pointer" src="https://github.com/user-attachments/assets/9fecd169-7a5a-42e6-ac4f-94da12e6e4f4" />
+<img width="503" height="80" alt="ribbon_config" src="https://github.com/user-attachments/assets/4e906c63-b19c-46e7-8065-c69a0e81bcd4" />
+<img width="503" height="80" alt="ribbon_delete_caption" src="https://github.com/user-attachments/assets/2e569948-2d1e-4fd6-ba09-6654c2554c73" />
+<img width="503" height="80" alt="ribbon_filter" src="https://github.com/user-attachments/assets/91e85e87-97e2-4e5b-812e-dc734de64730" />
+<img width="503" height="80" alt="ribbon_filter_text" src="https://github.com/user-attachments/assets/09eb2731-29c7-4852-b90c-e878bdea2317" />
+<img width="222" height="80" alt="ribbon_fit_to_window" src="https://github.com/user-attachments/assets/98f1cfbb-0ef7-4da8-bb47-aa1ce9b47e30" />
+<img width="221" height="80" alt="ribbon_generate_animation" src="https://github.com/user-attachments/assets/9bf92d28-ff66-48b9-af5c-f9943046ea31" />
+<img width="503" height="80" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/f9a67480-6598-44c4-9c11-f0e0cbd66593" />
+<img width="503" height="80" alt="ribbon_group_pointer" src="https://github.com/user-attachments/assets/eb91790f-6665-4b7b-a20a-5b6961b65370" />
+<img width="222" height="80" alt="ribbon_information" src="https://github.com/user-attachments/assets/0fb3a181-1450-4bed-af76-84543df1ace9" />
+<img width="503" height="80" alt="ribbon_motion_paths" src="https://github.com/user-attachments/assets/2a3e6316-e651-4163-a7c7-5a78d1cb7797" />
+<img width="222" height="80" alt="ribbon_output_data" src="https://github.com/user-attachments/assets/60ba2abd-4af1-4bb3-b448-b2dec138b591" />
+<img width="222" height="80" alt="ribbon_output_movie" src="https://github.com/user-attachments/assets/79838295-df37-4fec-80ce-964dbcce5c89" />
+<img width="221" height="80" alt="ribbon_preview" src="https://github.com/user-attachments/assets/2562b969-ff82-4550-a2f0-9752689c1e64" />
+<img width="221" height="80" alt="ribbon_remove_animation" src="https://github.com/user-attachments/assets/b4078be4-7358-4cd3-b921-a6e8ffb2b2fa" />
+<img width="503" height="80" alt="ribbon_rename" src="https://github.com/user-attachments/assets/4059bac6-de69-400b-a01b-1b9e1754c44d" />
+<img width="503" height="80" alt="ribbon_reset_filter" src="https://github.com/user-attachments/assets/09450b45-d709-425e-b316-6c83f73271a3" />
+<img width="503" height="80" alt="ribbon_shape_position" src="https://github.com/user-attachments/assets/0b18828f-c7a1-43d4-95f7-276fed98600c" />
+<img width="503" height="80" alt="ribbon_show_names" src="https://github.com/user-attachments/assets/c395e7fb-e618-426a-866b-0f13238e309a" />
+<img width="503" height="80" alt="ribbon_show_pointer_order" src="https://github.com/user-attachments/assets/9c2b3219-c8a2-4fc9-ae58-d8a6b861dfe5" />
+<img width="222" height="80" alt="ribbon_show_work_window" src="https://github.com/user-attachments/assets/f03f5546-39aa-46d0-a1cb-fbc82877d63a" />
+<img width="221" height="80" alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/93583279-a7e9-488f-901e-53c0f61bd06c" />
