@@ -50,6 +50,8 @@
 
 3. ウィンドウサイズを調整（必要に応じて小さくする）
 
+<br><br>
+
 > [!IMPORTANT]  
 > - VOICEVOX系音声合成アブリは、他のウィンドウの背面にいるとCPU/GPUを優先的に使用できず、合成処理の性能が落ちてしまいます。
 
@@ -62,14 +64,21 @@
 
 ## 1.2 音声合成の基本設定
 
-このプレゼンテーションファイルで、デフォルトで使用する **音声合成エンジン** や **音声合成モデル**、その他の調整項目を設定します。
+このプレゼンテーションファイルで、デフォルトで使用する **音声合成エンジン** や **音声合成モデル**、その他の調整項目を設定します。  
 
-1. NarraMaker の設定画面を開く（リボン [設定等] > [基本設定] ）
+
+1. NarraMaker の設定画面を開きます（リボン [設定等] > [基本設定] ）  
+    <img width="503" height="80" alt="ribbon_config" src="https://github.com/user-attachments/assets/4e906c63-b19c-46e7-8065-c69a0e81bcd4" />  
+
 2. **音声合成エンジン** を選択      
-3. **音声合成モデル** を選択 ... [変更]ボタン押下  
-4. 話速などの調整項目を設定 (必要な場合)  
 
-5. **[保存]** ボタン  
+3. **音声合成モデル** を選択 ... [変更]ボタン押下  
+
+4. 必要に応じて話速などの調整項目を設定します  
+
+5. **[保存]** ボタン を押します 
+
+<br><br>
 
 > [!WARNING]  
 > - **[保存]** は、設定内容をプレゼンテーションの中に埋め込みます。プレゼンテーションファイルの保存は行いません。
@@ -81,10 +90,15 @@
 
 # 2. 作成
 ## 2.1 読み上げるテキストの入力
-1. スライドノートエディターを開く ... リボンの **[スライドノート編集]** を押下
 
-2. 読み上げたい文章を入力する
-3. **[保存]** ボタン
+1. スライドノートエディターを開きます ... リボンの **[スライドノート編集]** を押下  
+    <img width="221" height="80" alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/93583279-a7e9-488f-901e-53c0f61bd06c" />    
+
+2. 読み上げたい文章を入力します
+
+3. **[保存]** ボタンを押下
+
+<br><br>
 
 > [!WARNING]  
 > - **[保存]** は、テキストをスライドノートに埋め込みます。プレゼンテーションファイルの保存は行いません。
@@ -96,10 +110,11 @@
 <br><br>
 
 ## 2.2 音声合成の実行（アニメーション生成）
-1. 音声生成ダイアログを開く ... リボン **[アニメーション生成]** を押下
+1. 音声生成ダイアログを開く ... リボン **[アニメーション生成]** を押下  
+    <img width="221" height="80" alt="ribbon_generate_animation" src="https://github.com/user-attachments/assets/9bf92d28-ff66-48b9-af5c-f9943046ea31" />  
 
-2. 音声合成を開始する ... オレンジ色の **[生成する]** ボタンを押下  
-  
+2. 音声合成を開始する ... オレンジ色の **[生成する]** ボタンを押下    
+
 3. 進捗を眺めながら終わるのを待つ
 
 > [!NOTE]  
@@ -207,12 +222,10 @@
 
 <img width="503" height="80" alt="ribbon_add_pointer" src="https://github.com/user-attachments/assets/b95f2c1d-4b6c-4af9-bfe4-e7b299883b25" />
 <img width="503" height="80" alt="ribbon_cancellation_pointer" src="https://github.com/user-attachments/assets/9fecd169-7a5a-42e6-ac4f-94da12e6e4f4" />
-<img width="503" height="80" alt="ribbon_config" src="https://github.com/user-attachments/assets/4e906c63-b19c-46e7-8065-c69a0e81bcd4" />
 <img width="503" height="80" alt="ribbon_delete_caption" src="https://github.com/user-attachments/assets/2e569948-2d1e-4fd6-ba09-6654c2554c73" />
 <img width="503" height="80" alt="ribbon_filter" src="https://github.com/user-attachments/assets/91e85e87-97e2-4e5b-812e-dc734de64730" />
 <img width="503" height="80" alt="ribbon_filter_text" src="https://github.com/user-attachments/assets/09eb2731-29c7-4852-b90c-e878bdea2317" />
 <img width="222" height="80" alt="ribbon_fit_to_window" src="https://github.com/user-attachments/assets/98f1cfbb-0ef7-4da8-bb47-aa1ce9b47e30" />
-<img width="221" height="80" alt="ribbon_generate_animation" src="https://github.com/user-attachments/assets/9bf92d28-ff66-48b9-af5c-f9943046ea31" />
 <img width="503" height="80" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/f9a67480-6598-44c4-9c11-f0e0cbd66593" />
 <img width="503" height="80" alt="ribbon_group_pointer" src="https://github.com/user-attachments/assets/eb91790f-6665-4b7b-a20a-5b6961b65370" />
 <img width="222" height="80" alt="ribbon_information" src="https://github.com/user-attachments/assets/0fb3a181-1450-4bed-af76-84543df1ace9" />
@@ -227,4 +240,3 @@
 <img width="503" height="80" alt="ribbon_show_names" src="https://github.com/user-attachments/assets/c395e7fb-e618-426a-866b-0f13238e309a" />
 <img width="503" height="80" alt="ribbon_show_pointer_order" src="https://github.com/user-attachments/assets/9c2b3219-c8a2-4fc9-ae58-d8a6b861dfe5" />
 <img width="222" height="80" alt="ribbon_show_work_window" src="https://github.com/user-attachments/assets/f03f5546-39aa-46d0-a1cb-fbc82877d63a" />
-<img width="221" height="80" alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/93583279-a7e9-488f-901e-53c0f61bd06c" />
