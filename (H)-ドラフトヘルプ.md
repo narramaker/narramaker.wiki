@@ -220,23 +220,28 @@
 - SharePoint/Teams上のプレゼンテーションファイル
 - 読み取り専用モードのプレゼンテーションファイル
 
-<img width="503" height="80" alt="ribbon_add_pointer" src="https://github.com/user-attachments/assets/b95f2c1d-4b6c-4af9-bfe4-e7b299883b25" />
-<img width="503" height="80" alt="ribbon_cancellation_pointer" src="https://github.com/user-attachments/assets/9fecd169-7a5a-42e6-ac4f-94da12e6e4f4" />
-<img width="503" height="80" alt="ribbon_delete_caption" src="https://github.com/user-attachments/assets/2e569948-2d1e-4fd6-ba09-6654c2554c73" />
-<img width="503" height="80" alt="ribbon_filter" src="https://github.com/user-attachments/assets/91e85e87-97e2-4e5b-812e-dc734de64730" />
-<img width="503" height="80" alt="ribbon_filter_text" src="https://github.com/user-attachments/assets/09eb2731-29c7-4852-b90c-e878bdea2317" />
-<img width="222" height="80" alt="ribbon_fit_to_window" src="https://github.com/user-attachments/assets/98f1cfbb-0ef7-4da8-bb47-aa1ce9b47e30" />
-<img width="503" height="80" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/f9a67480-6598-44c4-9c11-f0e0cbd66593" />
-<img width="503" height="80" alt="ribbon_group_pointer" src="https://github.com/user-attachments/assets/eb91790f-6665-4b7b-a20a-5b6961b65370" />
-<img width="222" height="80" alt="ribbon_information" src="https://github.com/user-attachments/assets/0fb3a181-1450-4bed-af76-84543df1ace9" />
-<img width="503" height="80" alt="ribbon_motion_paths" src="https://github.com/user-attachments/assets/2a3e6316-e651-4163-a7c7-5a78d1cb7797" />
-<img width="222" height="80" alt="ribbon_output_data" src="https://github.com/user-attachments/assets/60ba2abd-4af1-4bb3-b448-b2dec138b591" />
-<img width="222" height="80" alt="ribbon_output_movie" src="https://github.com/user-attachments/assets/79838295-df37-4fec-80ce-964dbcce5c89" />
-<img width="221" height="80" alt="ribbon_preview" src="https://github.com/user-attachments/assets/2562b969-ff82-4550-a2f0-9752689c1e64" />
-<img width="221" height="80" alt="ribbon_remove_animation" src="https://github.com/user-attachments/assets/b4078be4-7358-4cd3-b921-a6e8ffb2b2fa" />
-<img width="503" height="80" alt="ribbon_rename" src="https://github.com/user-attachments/assets/4059bac6-de69-400b-a01b-1b9e1754c44d" />
-<img width="503" height="80" alt="ribbon_reset_filter" src="https://github.com/user-attachments/assets/09450b45-d709-425e-b316-6c83f73271a3" />
-<img width="503" height="80" alt="ribbon_shape_position" src="https://github.com/user-attachments/assets/0b18828f-c7a1-43d4-95f7-276fed98600c" />
-<img width="503" height="80" alt="ribbon_show_names" src="https://github.com/user-attachments/assets/c395e7fb-e618-426a-866b-0f13238e309a" />
-<img width="503" height="80" alt="ribbon_show_pointer_order" src="https://github.com/user-attachments/assets/9c2b3219-c8a2-4fc9-ae58-d8a6b861dfe5" />
-<img width="222" height="80" alt="ribbon_show_work_window" src="https://github.com/user-attachments/assets/f03f5546-39aa-46d0-a1cb-fbc82877d63a" />
+
+
+<img width="622" height="98" alt="ribbon_add_pointer" src="https://github.com/user-attachments/assets/ba8323f4-833c-4b7d-be01-9c2301e8b0c7" />
+<img width="622" height="98" alt="ribbon_cancellation_pointer" src="https://github.com/user-attachments/assets/1c64b8a5-cbeb-41f8-8723-d70ab2ce05f8" />
+<img width="622" height="98" alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" />
+<img width="622" height="98" alt="ribbon_delete_caption" src="https://github.com/user-attachments/assets/9cd99496-6ba8-4562-a795-cf5a67d2f8f1" />
+<img width="274" height="98" alt="ribbon_export_data" src="https://github.com/user-attachments/assets/14a6e0e9-f58c-42b3-ab92-378f8cb2077f" />
+<img width="274" height="98" alt="ribbon_export_movie" src="https://github.com/user-attachments/assets/5220d4f5-7d5f-4fea-8076-df42bfb935b6" />
+<img width="622" height="98" alt="ribbon_filter" src="https://github.com/user-attachments/assets/8a04f056-4b58-435d-8e87-b02818da7f1b" />
+<img width="622" height="98" alt="ribbon_filter_text" src="https://github.com/user-attachments/assets/126807dc-72ca-4c55-919f-3a1b72f1a801" />
+<img width="274" height="98" alt="ribbon_fit_to_window" src="https://github.com/user-attachments/assets/1ff6c098-83e4-47ba-9347-85fec0191d0e" />
+<img width="274" height="98" alt="ribbon_generate_animation" src="https://github.com/user-attachments/assets/d965d832-ced4-4929-85bf-4a515f3d6462" />
+<img width="622" height="98" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/6fda778b-32b6-4d1e-ba61-3cdfdf5223e5" />
+<img width="622" height="98" alt="ribbon_group_pointer" src="https://github.com/user-attachments/assets/99623476-949b-4116-83e6-5dd641f3e118" />
+<img width="274" height="98" alt="ribbon_information" src="https://github.com/user-attachments/assets/dab0b7c1-8180-490b-9b0b-6e6870b0eaac" />
+<img width="622" height="98" alt="ribbon_motion_paths" src="https://github.com/user-attachments/assets/094967b0-0e48-4382-a2d4-0c5ab8bf5366" />
+<img width="274" height="98" alt="ribbon_preview" src="https://github.com/user-attachments/assets/8e81ff19-125c-48be-bb0f-61ddeeabb298" />
+<img width="274" height="98" alt="ribbon_remove_animation" src="https://github.com/user-attachments/assets/bff9dea4-d681-46d6-8945-cc4ffeedef88" />
+<img width="622" height="98" alt="ribbon_rename" src="https://github.com/user-attachments/assets/88a977ac-b125-42a5-95f1-77143ccc5665" />
+<img width="622" height="98" alt="ribbon_reset_filter" src="https://github.com/user-attachments/assets/869d5b96-b9f9-4006-88f5-bb459fa55f45" />
+<img width="622" height="98" alt="ribbon_shape_position" src="https://github.com/user-attachments/assets/cc3d3c60-7e44-4f79-8bc8-9761562e4870" />
+<img width="622" height="98" alt="ribbon_show_names" src="https://github.com/user-attachments/assets/dac4022d-6fec-4b10-b20c-5846e20ede79" />
+<img width="622" height="98" alt="ribbon_show_pointer_order" src="https://github.com/user-attachments/assets/cbf12dd6-66a6-42af-9b84-72ec7e6e4e4d" />
+<img width="274" height="98" alt="ribbon_show_work_window" src="https://github.com/user-attachments/assets/fa6c1c33-2417-4d0e-a414-e95a1025e454" />
+<img width="274" height="98" alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />
