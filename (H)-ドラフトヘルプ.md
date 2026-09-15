@@ -69,6 +69,7 @@
 
 1. NarraMaker の設定画面を開きます（リボン [設定等] > [基本設定] ）  
     <img width="622" height="98" alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" />  
+    <img width="622" alt="image" src="https://github.com/user-attachments/assets/da650e95-2aa7-4fb2-8b86-b499a34a8bd4" />
 
 2. **音声合成エンジン** を選択      
 
@@ -91,13 +92,12 @@
 # 2. 作成
 ## 2.1 読み上げるテキストの入力
 
-1. スライドノートエディターを開きます ... リボンの **[スライドノート編集]** を押下  
-    <img width="274" height="98" alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />  
-    
+| 画面 | 操作 |
+|-----|-------|
+| <img width="274" height="98" alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" /> | 1. スライドノートエディターを開きます ... リボンの **[スライドノート編集]** を押下 |
+| <img width="274" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />| 2. 読み上げたい文章を入力します<br><br> 3. **[保存]** ボタンを押下 |
 
-2. 読み上げたい文章を入力します
 
-3. **[保存]** ボタンを押下
 
 <br><br>
 
@@ -113,6 +113,9 @@
 ## 2.2 音声合成の実行（アニメーション生成）
 1. 音声生成ダイアログを開く ... リボン **[アニメーション生成]** を押下  
     <img width="274" height="98" alt="ribbon_generate_animation" src="https://github.com/user-attachments/assets/d965d832-ced4-4929-85bf-4a515f3d6462" />  
+
+    音声合成が必要なテキストがない場合はこの画面は表示されず、2.の操作も不要です。  
+    <img width="274" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" />
 
 2. 音声合成を開始する ... オレンジ色の **[生成する]** ボタンを押下    
 
