@@ -2,6 +2,7 @@
 <img width="240" height="28" alt="image" src="https://github.com/user-attachments/assets/5ffb85fe-887a-475e-b977-1e5d7a9a222c" />
 <img width="240" height="28" alt="image" src="https://github.com/user-attachments/assets/682d79f4-0f34-4175-803e-26ab79348be3" />
 <img width="428" height="47" alt="image" src="https://github.com/user-attachments/assets/6ca99a3b-87f4-4c14-91d5-b9fec3c7a78d" />
+<img width="279" height="46" alt="image" src="https://github.com/user-attachments/assets/39cdfc77-6614-475c-beae-bb0a9a96780d" />
 
 ナレーション作成ヘルプ
 # 📚 目次
