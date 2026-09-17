@@ -58,25 +58,32 @@
 
 ---
 # 1. 準備
+ナレーション作成の準備として下記２点を説明します。  
+- 音声合成アプリの起動・ピン止め  
+- 音声合成の基本設定  
+
+
 ## 1.1 音声合成アプリの起動・ピン止め
-音声ナレーションを作成するためには、音声合成アプリが起動している必要があります。また、音声合成の処理性能が落ちないように音声合成アブリのウィンドウが前面に出ている必要があります。
+音声ナレーションを作成するためには、音声合成アプリが起動している必要があります。  
+また、音声合成の処理性能が落ちないようにアブリのウィンドウが前面に出ている必要があります。
 
 1. **音声合成アプリを起動**  
-    <img width="300" alt="image" src="https://github.com/user-attachments/assets/44809e37-0bad-41ad-8185-33da2e93243b" />  
+    <img width="300" alt="image" src="https://github.com/user-attachments/assets/56b51a02-1bab-486b-b5a2-05e68270f396" />  
+
 
 2. **音声合成アプリのウィンドウを ピン止め**（前面に設定）  
     ピン止めすると音声合成アプリのウィンドウが常に前面に表示されるようになります。たいていの場合、PowerPoint画面を操作しにくくなります。  
     <img width="300" alt="image" src="https://github.com/user-attachments/assets/39cdfc77-6614-475c-beae-bb0a9a96780d" />  
 
-1. **ウィンドウを小さくする**  
+3. **ウィンドウを小さくする**  
     ウィンドウを限りなく小さくして画面の隅に置いておくと、邪魔になりません。  
-    ウィンドウを最小化しても性能が落ちない場合がありますので、試す価値はあります。  
+    ウィンドウの最小化も試す価値はあります。（最小化しても性能が落ちないことが多いです）  
     <img width="240" height="28" alt="image" src="https://github.com/user-attachments/assets/5ffb85fe-887a-475e-b977-1e5d7a9a222c" />  
 
+<br><br>
 
 > [!IMPORTANT]  
 > - VOICEVOX系音声合成アブリは、他のウィンドウの背面にいると処理性能が落ちてしまいます。これは、WindowsによってCPU/GPUの優先順位を下げられてしまうためです。
-> - ウィンドウが邪魔になるようなら最小化して試してみることをお勧めします。ウィンドウを最小化しても性能が落ちないことがあります。
 
 <br><br>
 
@@ -101,7 +108,8 @@
 <br><br>
 
 > [!WARNING]  
-> - **[保存]** は、設定内容をプレゼンテーションの中に埋め込みます。プレゼンテーションファイルの保存は行いません。
+> - **[保存]** は、設定内容をプレゼンテーションの中に埋め込みます。  
+> プレゼンテーションファイルの保存は行いません。
 
 > [!NOTE]  
 > - 話速などの **調整項目** は、音声成合成アプリの設定項目を NarraMaker で入力できるようにしているものです。調整項目の説明は、音声合成アプリのヘルプで確認できます。  
@@ -307,4 +315,3 @@
 <img width="622" height="98" alt="ribbon_show_names" src="https://github.com/user-attachments/assets/dac4022d-6fec-4b10-b20c-5846e20ede79" />
 <img width="622" height="98" alt="ribbon_show_pointer_order" src="https://github.com/user-attachments/assets/cbf12dd6-66a6-42af-9b84-72ec7e6e4e4d" />
 <img width="274" height="98" alt="ribbon_show_work_window" src="https://github.com/user-attachments/assets/fa6c1c33-2417-4d0e-a414-e95a1025e454" />
-<img width="741" height="440" alt="image" src="https://github.com/user-attachments/assets/56b51a02-1bab-486b-b5a2-05e68270f396" />
