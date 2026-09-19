@@ -357,3 +357,4 @@
 <img width="274" height="98" alt="ribbon_show_work_window" src="https://github.com/user-attachments/assets/fa6c1c33-2417-4d0e-a414-e95a1025e454" />
 <img width="691" height="316" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
 
+<img width="741" height="441" alt="image" src="https://github.com/user-attachments/assets/17de8dff-cec6-4ae6-87e4-ee7f8b6d3b90" />
