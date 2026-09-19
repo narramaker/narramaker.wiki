@@ -256,7 +256,7 @@
 
 [目次に戻る](#-%E7%9B%AE%E6%AC%A1)<br><br>
 
-## 3.7 読み仮名の調整（NarraMaker）
+## 3.7 読み仮名の調整
 音声合成アプリが意図通りに単語を読まない場合は、読み仮名を指定しましょう。 スライドノート内で音読み仮名を指定する方法と、音声合成アプリの辞書を使う方法があります。
 
 1. **スライドノート内で読み仮名を指定する**  
@@ -276,29 +276,60 @@
     <img width="300" alt="image" src="https://github.com/user-attachments/assets/5474f1c1-33c6-474e-9506-878dbca9cea6" /> 
 
 > [!IMPORTANT]
-> 辞書の登録・変更は生成済みの音声に反映されません。  
-> 辞書を変更したら、必要に応じて音声を再生成してください。
-> 
+> **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
    
 [目次に戻る](#-%E7%9B%AE%E6%AC%A1)<br><br>
 
-## 3.8 読み仮名の調整（音声合成アプリ辞書）
+
+## 3.9 アクセントの調整
+単語のイントネーションに違和感がある場合は、音声合成アプリの **読み方＆アクセント辞書** に単語を登録してアクセントを調整します。
+
+- 音声合成アプリの **読み方＆アクセント辞書**
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/17de8dff-cec6-4ae6-87e4-ee7f8b6d3b90" />
+
+> [!IMPORTANT]
+> **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
 
 [目次に戻る](#-%E7%9B%AE%E6%AC%A1)<br><br>
 
-## 3.9 イントネーションの調整（音声合成アプリ辞書）
+## 3.10 音声を作り直す
+**読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。  
 
-[目次に戻る](#-%E7%9B%AE%E6%AC%A1)<br><br>
+- リボンの **[音声合成]** を使用すると、生成済みの音声を破棄して改めて音声が生成されます。  
 
-## 3.10 音声を作り直す（キャッシュを使わない）
+  <img width="622" height="98" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/6fda778b-32b6-4d1e-ba61-3cdfdf5223e5" />
 
 [目次に戻る](#-%E7%9B%AE%E6%AC%A1)<br><br>
 
 ## 3.11 クローズドキャプションの一時的な削除
+クローズドキャプションのテキストボックスとアニメーションを削除します。  
+**[アニメーション生成]** を実行すれば再びクローズドキャプションが生成されます。  
+現在の NarraMaker ではあまり需要がない機能です。
+
+<img width="622" height="98" alt="ribbon_delete_caption" src="https://github.com/user-attachments/assets/9cd99496-6ba8-4562-a795-cf5a67d2f8f1" />
 
 [目次に戻る](#-%E7%9B%AE%E6%AC%A1)<br><br>
 
-## 3.12クローズドキャプションの ON/OFF 設定
+## 3.12 クローズドキャプションの ON/OFF 設定
+クローズドキャプションは、プレゼンテーションファイル全体で ON/OFF する方法と、スライドノート内で局所的に ON/OFF することができます。
+
+- プレゼンテーションファイル全体で設定する  
+  NarraMaker基本設定を開いて、「クローズドキャプションを生成しない」のチェックをON/OFFします。 
+    <img width="622" height="98" alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" />  
+
+  <img width="691" height="316" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
+
+- スライドノート内で局所的に ON/OFF を変更
+  ```
+  [#cc:off]
+  ここからの読み上げは、クローズドキャプションがありません。
+
+  [#cc:on]
+  ここからの読み上げは、クローズドキャプションが表示されます。
+
+  [#cc]
+  on/offを省略するとプレゼンテーションファイル全体の設定に戻ります。
+  ```
 
 [目次に戻る](#-%E7%9B%AE%E6%AC%A1)<br><br>
 
@@ -336,14 +367,14 @@
 <img width="622" height="98" alt="ribbon_cancellation_pointer" src="https://github.com/user-attachments/assets/1c64b8a5-cbeb-41f8-8723-d70ab2ce05f8" />
 <br><br>
 
-<img width="622" height="98" alt="ribbon_delete_caption" src="https://github.com/user-attachments/assets/9cd99496-6ba8-4562-a795-cf5a67d2f8f1" />
+
 <img width="274" height="98" alt="ribbon_export_data" src="https://github.com/user-attachments/assets/14a6e0e9-f58c-42b3-ab92-378f8cb2077f" />
 <img width="274" height="98" alt="ribbon_export_movie" src="https://github.com/user-attachments/assets/5220d4f5-7d5f-4fea-8076-df42bfb935b6" />
 <img width="622" height="98" alt="ribbon_filter" src="https://github.com/user-attachments/assets/8a04f056-4b58-435d-8e87-b02818da7f1b" />
 <img width="622" height="98" alt="ribbon_filter_text" src="https://github.com/user-attachments/assets/126807dc-72ca-4c55-919f-3a1b72f1a801" />
 <img width="274" height="98" alt="ribbon_fit_to_window" src="https://github.com/user-attachments/assets/1ff6c098-83e4-47ba-9347-85fec0191d0e" />
 
-<img width="622" height="98" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/6fda778b-32b6-4d1e-ba61-3cdfdf5223e5" />
+
 <img width="622" height="98" alt="ribbon_group_pointer" src="https://github.com/user-attachments/assets/99623476-949b-4116-83e6-5dd641f3e118" />
 <img width="274" height="98" alt="ribbon_information" src="https://github.com/user-attachments/assets/dab0b7c1-8180-490b-9b0b-6e6870b0eaac" />
 <img width="622" height="98" alt="ribbon_motion_paths" src="https://github.com/user-attachments/assets/094967b0-0e48-4382-a2d4-0c5ab8bf5366" />
@@ -355,6 +386,3 @@
 <img width="622" height="98" alt="ribbon_show_names" src="https://github.com/user-attachments/assets/dac4022d-6fec-4b10-b20c-5846e20ede79" />
 <img width="622" height="98" alt="ribbon_show_pointer_order" src="https://github.com/user-attachments/assets/cbf12dd6-66a6-42af-9b84-72ec7e6e4e4d" />
 <img width="274" height="98" alt="ribbon_show_work_window" src="https://github.com/user-attachments/assets/fa6c1c33-2417-4d0e-a414-e95a1025e454" />
-<img width="691" height="316" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
-
-<img width="741" height="441" alt="image" src="https://github.com/user-attachments/assets/17de8dff-cec6-4ae6-87e4-ee7f8b6d3b90" />
