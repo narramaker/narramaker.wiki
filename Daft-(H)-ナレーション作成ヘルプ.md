@@ -48,7 +48,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 > 💻音声合成アプリのピン止め  
 > <img width="240" alt="image" src="https://github.com/user-attachments/assets/39cdfc77-6614-475c-beae-bb0a9a96780d" />  
 
-> 💻リボン **設定等** > **基本設定**   
+> 💻リボン：**設定等** > **基本設定**   
 > <img width="400"  alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" /><br>
 
 > 💻NarraMaker 基本設定  
@@ -138,7 +138,8 @@ PowerPoint の **NarraMaker タブ** で操作します。
 >   - 大きなテキストの一部分だけを繰り返し視聴・調整したい  
 >   - 音声合成モデルや話速などの調整を色々試したい  
 > 
-> <img width="300" alt="image" src="https://github.com/user-attachments/assets/5b8f17fe-bf5f-4854-991f-0d9fd978920a" /><br>
+> >💻 音声合成アプリ [読み方アクセント辞書]  
+> > <img width="300" alt="image" src="https://github.com/user-attachments/assets/5b8f17fe-bf5f-4854-991f-0d9fd978920a" /><br>
 > 
 
 [目次に戻る](#index)<br><br>
@@ -321,6 +322,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 頻繁に使用する読み仮名は辞書に登録しておくと効率的です。  
 音声合成アプリの [設定] > [読み方アクセント辞書] を開いて登録します。  
 
+> 💻 音声合成アプリ [読み方アクセント辞書]
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/5474f1c1-33c6-474e-9506-878dbca9cea6" /> 
 
 ❗ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
@@ -338,6 +340,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 音声合成アプリの [設定] > [読み方アクセント辞書] を開いて登録します。  
 
+> 💻 音声合成アプリ [読み方アクセント辞書]
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/17de8dff-cec6-4ae6-87e4-ee7f8b6d3b90" />
 
 ❗ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
@@ -354,7 +357,8 @@ PowerPoint の **NarraMaker タブ** で操作します。
 **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。  
 
 リボンの **[音声合成]** を使用すると、生成済みの音声を破棄して改めて音声が生成されます。  
-<img width="622" height="98" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/6fda778b-32b6-4d1e-ba61-3cdfdf5223e5" />
+> 💻リボン：**[音声合成]**  
+> <img width="622" height="98" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/6fda778b-32b6-4d1e-ba61-3cdfdf5223e5" />
 
 <br>
 
@@ -377,14 +381,15 @@ PowerPoint の **NarraMaker タブ** で操作します。
 ここからの読み上げは、クローズドキャプションが表示されます。
 
 [#Cc]
-on/offを省略するとプレゼンテーションファイル全体の設定に戻ります。
+on/offを省略すると基本設定の指定に戻ります。
 ```
 
 ### 3.10.2 プレゼンテーションファイル全体で設定する  
 NarraMaker基本設定を開いて、「クローズドキャプションを生成しない」のチェックをON/OFFします。 
-<img width="622" height="98" alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" />  
-
-<img width="691" height="316" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
+> 💻リボン：**設定等** > **基本設定**   
+><img width="400" alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" />  
+> 💻NarraMaker 基本設定  
+><img width="400" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
 
 <br>
 
