@@ -21,3 +21,4 @@
 <img width="622" height="98" alt="ribbon_show_names" src="https://github.com/user-attachments/assets/dac4022d-6fec-4b10-b20c-5846e20ede79" />
 <img width="622" height="98" alt="ribbon_show_pointer_order" src="https://github.com/user-attachments/assets/cbf12dd6-66a6-42af-9b84-72ec7e6e4e4d" />
 <img width="274" height="98" alt="ribbon_show_work_window" src="https://github.com/user-attachments/assets/fa6c1c33-2417-4d0e-a414-e95a1025e454" />
+<img width="691" height="316" alt="image" src="https://github.com/user-attachments/assets/7d59eb42-9e1e-495d-b90b-3d8b8f4b7a7c" />
