@@ -106,7 +106,7 @@ PowerPoint に戻って操作します。
 3. 進捗を眺めながら終わるのを待つ  
 
 > 💻スライドノートエディター  
-> <img width="300" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
+> <img width="300" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" /><br>
 > 💻音声生成ダイアログ  
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" /><br>
 音声が生成済みの場合は表示されません。  
