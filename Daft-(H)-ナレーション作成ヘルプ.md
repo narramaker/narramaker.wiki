@@ -173,7 +173,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 -->
 
 <details>
-<summary>3.1 クローズドキャプションの長さ</summary>
+<summary>🔣 3.1 クローズドキャプションの長さ</summary>
 
 ## 3.1 クローズドキャプションの長さ
 
@@ -205,7 +205,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 </details>
 
 <details>
-<summary>3.2 読点「、」の調整</summary>
+<summary>🔣 3.2 読点「、」の調整</summary>
 
 ## 3.2 読点「、」の調整
 息継ぎの有無やタイミングに違和感を持ったら、読点「、」の有無・位置を調整します。  
@@ -217,7 +217,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 </details>
 
 <details>
-<summary>3.3 読点「、」・中黒「・」が多い文</summary>
+<summary>🔣 3.3 読点「、」・中黒「・」が多い文</summary>
 
 ## 3.3 列挙の読点「、」調整
 
@@ -243,7 +243,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 </details>
 
 <details>
-<summary>3.4 音声の変更</summary>
+<summary>🔣 3.4 音声の変更</summary>
 
 ## 3.4 音声の変更  
 ナレーションの途中で音声を変えたい場合は、[#Speaker] ディレクティブを使用します。音声合成アプリも変更する場合は [#Engine] または [#Port] を使用します。
@@ -272,7 +272,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 </details>
 
 <details>
-<summary>3.5 声の速さや音量を調整</summary>
+<summary>🔣 3.5 声の速さや音量を調整</summary>
 
 ## 3.5 声の速さや音量を調整
   ```
@@ -285,7 +285,9 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 </details>
 
-<a id="3.6"></a>
+<details>
+<summary>🔣 3.6 読み上げの余白時間の調整</summary>
+
 ## 3.6 読み上げの余白時間の調整
 音声合成アプリやモデルによっては、行間の無音時間が短くてせっかちに聞こえる場合があります。違和感があるときに調整しましょう。
 また、大事なことをゆっくり言う場面では、無音時間を少し長めにすると良いでしょう。  
@@ -302,10 +304,15 @@ PowerPoint の **NarraMaker タブ** で操作します。
   ```
   [#Quiet:1]
   ```
+<br>
 
-[目次に戻る](#index)<br><br>
+---
 
-<a id="3.7"></a>
+</details>
+
+<details>
+<summary>🔣 3.7 読み仮名の調整</summary>
+
 ## 3.7 読み仮名の調整
 音声合成アプリが意図通りに単語を読まない場合は、読み仮名を指定しましょう。 スライドノート内で音読み仮名を指定する方法と、音声合成アプリの辞書を使う方法があります。
 
@@ -323,11 +330,15 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 > [!IMPORTANT]
 > **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
-  
-[目次に戻る](#index)<br><br>
+<br>
 
+---
 
-<a id="3.8"></a>
+</details>
+
+<details>
+<summary>🔣 3.8 アクセントの調整</summary>
+
 ## 3.8 アクセントの調整
 単語のイントネーションに違和感がある場合は、音声合成アプリの **読み方＆アクセント辞書** に単語を登録してアクセントを調整します。
 
@@ -336,10 +347,15 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 > [!IMPORTANT]
 > **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
+<br>
 
-[目次に戻る](#index)<br><br>
+---
 
-<a id="3.9"></a>
+</details>
+
+<details>
+<summary>🔣 3.9 音声を作り直す</summary>
+
 ## 3.9 音声を作り直す
 **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。  
 
@@ -347,9 +363,15 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
   <img width="622" height="98" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/6fda778b-32b6-4d1e-ba61-3cdfdf5223e5" />
 
-[目次に戻る](#index)<br><br>
+<br>
 
-<a id="3.10"></a>
+---
+
+</details>
+
+<details>
+<summary>🔣 3.10 クローズドキャプションの ON/OFF 設定</summary>
+
 ## 3.10 クローズドキャプションの ON/OFF 設定
 クローズドキャプションは、プレゼンテーションファイル全体で ON/OFF する方法と、スライドノート内で局所的に ON/OFF することができます。
 
@@ -371,8 +393,15 @@ PowerPoint の **NarraMaker タブ** で操作します。
   on/offを省略するとプレゼンテーションファイル全体の設定に戻ります。
   ```
 
-[目次に戻る](#index)<br><br>
+<br>
 
+---
+
+</details>
+
+<br><br>
+[目次に戻る](#index)
+<br><br>
 <a id="4"></a>
 # 4. 小技
 
