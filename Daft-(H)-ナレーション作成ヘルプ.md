@@ -61,9 +61,9 @@ PowerPoint に戻って操作します。
 4. 必要に応じて話速などの **パラメーター** を変更  
 5. **[保存]** ボタン を押下  
 <br><br>
-> 💻リボン
+> 💻リボン  
 > <img width="400"  alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" /><br>
-> 💻NarraMaker 基本設定
+> 💻NarraMaker 基本設定  
 > <img width="400" alt="image" src="https://github.com/user-attachments/assets/da650e95-2aa7-4fb2-8b86-b499a34a8bd4" />
 
 <br>
@@ -96,8 +96,8 @@ PowerPoint に戻って操作します。
 5. 進捗を眺めながら終わるのを待つ  
 
 >💻リボン  
-<img width="200"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />  
-💻スライドノートエディター と 💻音声生成ダイアログ   
+<img width="200"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" /><br>  
+💻スライドノートエディター と 💻音声生成ダイアログ<br>   
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" /><br>
 
