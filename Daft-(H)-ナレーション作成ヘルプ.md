@@ -322,8 +322,8 @@ PowerPoint の **NarraMaker タブ** で操作します。
 頻繁に使用する読み仮名は辞書に登録しておくと効率的です。  
 音声合成アプリの [設定] > [読み方アクセント辞書] を開いて登録します。  
 
-> 💻 音声合成アプリ [読み方アクセント辞書]
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/5474f1c1-33c6-474e-9506-878dbca9cea6" /> 
+> 💻 音声合成アプリ [読み方アクセント辞書]  
+> <img width="300" alt="image" src="https://github.com/user-attachments/assets/5474f1c1-33c6-474e-9506-878dbca9cea6" /> 
 
 ❗ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
 <br>
@@ -341,7 +341,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 音声合成アプリの [設定] > [読み方アクセント辞書] を開いて登録します。  
 
 > 💻 音声合成アプリ [読み方アクセント辞書]
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/17de8dff-cec6-4ae6-87e4-ee7f8b6d3b90" />
+> <img width="300" alt="image" src="https://github.com/user-attachments/assets/17de8dff-cec6-4ae6-87e4-ee7f8b6d3b90" />
 
 ❗ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
 <br>
@@ -387,9 +387,9 @@ on/offを省略すると基本設定の指定に戻ります。
 ### 3.10.2 プレゼンテーションファイル全体で設定する  
 NarraMaker基本設定を開いて、「クローズドキャプションを生成しない」のチェックをON/OFFします。 
 > 💻リボン：**設定等** > **基本設定**   
-><img width="400" alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" />  
+> <img width="400" alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" />  
 > 💻NarraMaker 基本設定  
-><img width="400" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
+> <img width="400" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
 
 <br>
 
