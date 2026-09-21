@@ -60,9 +60,11 @@ PowerPoint に戻って操作します。
 3. **音声合成モデル** を選択 ... [変更]ボタン押下  
 4. 必要に応じて話速などの **パラメーター** を変更  
 5. **[保存]** ボタン を押下  
-   
-<img width="400"  alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" /><br>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/da650e95-2aa7-4fb2-8b86-b499a34a8bd4" />
+<br><br>
+> 💻リボン
+> <img width="400"  alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" /><br>
+> 💻NarraMaker 基本設定
+> <img width="400" alt="image" src="https://github.com/user-attachments/assets/da650e95-2aa7-4fb2-8b86-b499a34a8bd4" />
 
 <br>
 
@@ -86,37 +88,26 @@ PowerPoint に戻って操作します。
 ## 2.1 読み上げるテキストの入力
 
 **スライドノートエディター** を開いて、読み上げたい文章を入力して保存します。
-| 画面 | 操作 |
-| :--- | :--- |
-| <img width="200"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" /> | **[スライドノート編集]** を押下 |
-| <img width="200" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" /> | 読み上げたい文章を入力<br>**[生成]** ボタンを押下 |
 
-1. **[スライドノート編集]** を押下  
+1. リボンの **[スライドノート編集]** を押下  
 2. 読み上げたい文章を入力  
 3. **[生成]** ボタンを押下     
-    <img width="200"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />  
-    <img width="200" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
+4. 音声生成ダイアログで、オレンジ色の **[生成する]** ボタンを押下    
+5. 進捗を眺めながら終わるのを待つ  
 
+>💻リボン  
+<img width="200"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />  
+💻スライドノートエディター と 💻音声生成ダイアログ   
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" /><br>
 
 <br><br>
 
 > [!WARNING]  
 > - **[保存]** は、テキストをスライドノートに埋め込みます。プレゼンテーションファイルの保存は行いません。
 
-> [!NOTE]  
-> - **[生成]** ボタンを押すと、保存とアニメーション生成が同時に実行されます。  
-> - 右上の **[+] [-]** ボタンで文字サイスを変更できます。
 
-[目次に戻る](#index)<br><br>
 
-## 2.2 音声合成の実行（アニメーション生成）
-1. 音声生成ダイアログを開く ... リボン **[アニメーション生成]** を押下      
-1. 音声合成を開始する ... オレンジ色の **[生成する]** ボタンを押下    
-2. 進捗を眺めながら終わるのを待つ  
-   
-    <img width="200"  alt="ribbon_generate_animation" src="https://github.com/user-attachments/assets/d965d832-ced4-4929-85bf-4a515f3d6462" />    
-
-    <img width="200" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" /><br>
 
 > [!NOTE]  
 > 音声が生成済みの場合は、音声生成ダイアログは表示されません。
