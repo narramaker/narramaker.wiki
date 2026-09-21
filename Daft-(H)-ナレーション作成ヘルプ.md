@@ -60,7 +60,7 @@ PowerPoint に戻って操作します。
 3. **音声合成モデル** を選択 ... [変更]ボタン押下  
 4. 必要に応じて話速などの **パラメーター** を変更  
 5. **[保存]** ボタン を押下  
-<br><br>
+
 > 💻リボン **設定等** > **基本設定**   
 > <img width="400"  alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" /><br>
 > 💻NarraMaker 基本設定  
@@ -93,9 +93,9 @@ PowerPoint に戻って操作します。
 2. 読み上げたい文章を入力  
 
 >💻リボン  **[スライドノート編集]**  
-<img width="300"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />   
-💻スライドノートエディター  
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
+><img width="300"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />   
+>💻スライドノートエディター  
+><img width="300" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
 <br>
 
 [目次に戻る](#index)<br><br>
