@@ -340,7 +340,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 音声合成アプリの [設定] > [読み方アクセント辞書] を開いて登録します。  
 
-> 💻 音声合成アプリ [読み方アクセント辞書]
+> 💻 音声合成アプリ [読み方アクセント辞書]  
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/17de8dff-cec6-4ae6-87e4-ee7f8b6d3b90" />
 
 ❗ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
