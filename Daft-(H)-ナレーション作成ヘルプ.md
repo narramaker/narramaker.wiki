@@ -102,7 +102,8 @@ PowerPoint に戻って操作します。
 <br>
 
 <details>
-<summary><font size="4">■ 参考画面</font></summary>
+<summary>■ 参考画面</summary>
+<br>
 
 > 💻リボン：**[スライドノート編集]**  
 > <img width="300"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />   
