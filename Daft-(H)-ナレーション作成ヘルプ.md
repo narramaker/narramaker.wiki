@@ -48,7 +48,7 @@
 > [!IMPORTANT] 
 > (※1) ピン止めの理由  
 > <img width="240" alt="image" src="https://github.com/user-attachments/assets/39cdfc77-6614-475c-beae-bb0a9a96780d" />  
-> VOICEVOX系音声合成アブリは、他のウィンドウの背面にいると処理性能が極端に落ちます。 そのため、ウィンドウをピン止めして常に前面に置いておく必要があります。 なお、ウィンドウをピン止めした後であれば最小化しても性能は落ちないようです。  
+> VOICEVOX系音声合成アブリは、他のウィンドウの背面にいると処理性能が極端に落ちます。CPU/GPUの優先順位が落ちてしまうためです。それを回避するために、ウィンドウをピン止めして常に前面にあるようにします。なお、不思議なことにピン止めした後であれば、ウィンドウを最小化しても性能は落ちないようです。  
 
 ## 1.2 音声合成の基本設定
 
@@ -61,29 +61,29 @@ PowerPoint に戻って操作します。
 4. 必要に応じて話速などの **パラメーター** を変更  
 5. **[保存]** ボタン を押下  
 <br><br>
-> 💻リボン  
+> 💻リボン **設定等** > **基本設定**   
 > <img width="400"  alt="ribbon_config" src="https://github.com/user-attachments/assets/2b812302-c060-4228-adc8-7927632fe180" /><br>
 > 💻NarraMaker 基本設定  
-> <img width="400" alt="image" src="https://github.com/user-attachments/assets/da650e95-2aa7-4fb2-8b86-b499a34a8bd4" />
+> <img width="400" alt="image" src="https://github.com/user-attachments/assets/7d59eb42-9e1e-495d-b90b-3d8b8f4b7a7c" />
 
 <br>
 
 > [!WARNING]  
-> - **[保存]** は、設定内容をプレゼンテーションの中に埋め込みます。  
+> **[保存]** は、設定内容をプレゼンテーションの中に埋め込みます。  
 > プレゼンテーションファイルの保存は行いません。
 
 > [!NOTE]  
-> - **パラメーター** の詳細は、音声合成アプリのヘルプで確認できます。  
-> - NarraMaker でサポートしていないパラメーターもあります。
+> 話速などのパラメーターの詳細は、音声合成アプリのヘルプで確認できます。  
+> NarraMaker はすべてのパラメーターをサポートしていません。
 
 [目次に戻る](#index)<br><br>
 
 <a id="2"></a>
 # 2. 作成
 この章では以下のステップを説明します。  
->2.1 読み上げるテキストの入力（スライドノート編集）  
->2.2 音声合成処理の実行（アニメーション生成）  
->2.3 生成した音声の確認（プレビュー）  
+>- 読み上げるテキストの入力  
+>- 音声合成処理の実行  
+>- 生成した音声の確認  
 
 ## 2.1 読み上げるテキストの入力
 
@@ -91,26 +91,30 @@ PowerPoint に戻って操作します。
 
 1. リボンの **[スライドノート編集]** を押下  
 2. 読み上げたい文章を入力  
-3. **[生成]** ボタンを押下     
-4. 音声生成ダイアログで、オレンジ色の **[生成する]** ボタンを押下    
-5. 進捗を眺めながら終わるのを待つ  
 
->💻リボン  
-<img width="200"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" /><br>  
-💻スライドノートエディター と 💻音声生成ダイアログ<br>   
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" /><br>
+>💻リボン  **[スライドノート編集]**  
+<img width="300"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />   
+💻スライドノートエディター  
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
+<br>
 
-<br><br>
-
-> [!WARNING]  
-> - **[保存]** は、テキストをスライドノートに埋め込みます。プレゼンテーションファイルの保存は行いません。
+[目次に戻る](#index)<br><br>
 
 
+## 2.2 音声合成処理の実行  
+
+1. **[生成]** ボタンを押下     
+2. 音声生成ダイアログで、オレンジ色の **[生成する]** ボタンを押下    
+3. 進捗を眺めながら終わるのを待つ  
+
+>💻音声生成ダイアログ  
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" /><br>
+音声が生成済みの場合は表示されません。  
 
 
 > [!NOTE]  
-> 音声が生成済みの場合は、音声生成ダイアログは表示されません。
+> 生成された音声は、スライド内に音声オブジェクトとして埋め込まれます。  
+> 音声オブジェクトを誤って削除しても、もう一度生成すれば復元します。
 
 [目次に戻る](#index)<br><br>
 
