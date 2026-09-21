@@ -81,9 +81,9 @@ PowerPoint に戻って操作します。
 <a id="2"></a>
 # 2. 作成
 この章では以下のステップを説明します。  
->- 読み上げるテキストの入力  
->- 音声合成処理の実行  
->- 生成した音声の確認  
+> - 読み上げるテキストの入力  
+> - 音声合成処理の実行  
+> - 生成した音声の確認  
 
 ## 2.1 読み上げるテキストの入力
 
@@ -92,10 +92,10 @@ PowerPoint に戻って操作します。
 1. リボンの **[スライドノート編集]** を押下  
 2. 読み上げたい文章を入力  
 
->💻リボン  **[スライドノート編集]**  
-><img width="300"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />   
->💻スライドノートエディター  
-><img width="300" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
+> 💻リボン  **[スライドノート編集]**  
+> <img width="300"  alt="ribbon_slide_note_editor" src="https://github.com/user-attachments/assets/7090b4c8-068e-48ef-85c2-b426c41ee7d3" />   
+> 💻スライドノートエディター  
+> <img width="300" alt="image" src="https://github.com/user-attachments/assets/12550195-be2e-4c2b-82b7-19c32f1d9983" />
 <br>
 
 [目次に戻る](#index)<br><br>
@@ -107,21 +107,21 @@ PowerPoint に戻って操作します。
 2. 音声生成ダイアログで、オレンジ色の **[生成する]** ボタンを押下    
 3. 進捗を眺めながら終わるのを待つ  
 
->💻音声生成ダイアログ  
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" /><br>
+> 💻音声生成ダイアログ  
+> <img width="300" alt="image" src="https://github.com/user-attachments/assets/c7818641-b06c-4843-a40f-9470a472f585" /><br>
 音声が生成済みの場合は表示されません。  
 
-
 > [!NOTE]  
-> 生成された音声は、スライド内に音声オブジェクトとして埋め込まれます。  
-> 音声オブジェクトを誤って削除しても、もう一度生成すれば復元します。
+> 生成された音声は、スライド内に🔈音声オブジェクトとして埋め込まれます。  
+> 🔈音声オブジェクトを誤って削除しても、もう一度生成すれば復元します。
 
 [目次に戻る](#index)<br><br>
 
-## 2.3 合成した音声の確認（プレビュー）
+## 2.3 合成した音声の確認  
 生成した音声を聞いてみます。 プレビューで視聴するか、スライドショーを実行します。
 
-- **[プレビュー]** を押下  
+1. **[プレビュー]** を押下  または、
+2. **Shift+F5キー** でスライドショーを実行
 
   <img width="200" alt="ribbon_preview" src="https://github.com/user-attachments/assets/8e81ff19-125c-48be-bb0f-61ddeeabb298" />  
 
