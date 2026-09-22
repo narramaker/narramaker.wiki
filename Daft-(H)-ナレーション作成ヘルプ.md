@@ -1,4 +1,20 @@
-<a href="#test">ナレーション作成ヘルプ</a>
+<style>
+  /* 1. デフォルト（Firefox, Edgeなど）では、通常のリンクを表示、Chrome用は隠す */
+  .link-for-others { display: inline !important; }
+  .link-for-chrome { display: none !important; }
+
+  /* 2. 【Chrome限定ハック】Chromeでのみ、この中身が適用される */
+  @media screen and (-webkit-min-device-pixel-ratio:0) and (min-resolution:.001dpcm) {
+    .link-for-others { display: none !important; }
+    .link-for-chrome { display: inline !important; }
+  }
+</style>
+
+<!-- リンク元 -->
+<span class="link-for-chrome"><a href="#user-content-my-target">ここへジャンプ（Chrome用）</a></span>
+<span class="link-for-others"><a href="#my-target">ここへジャンプ（他ブラウザ用）</a></span>
+
+<a href="#my-target">ナレーション作成ヘルプ</a>
 
 <a id="index"/>
 # 📚 目次
@@ -21,7 +37,7 @@
 ## [5. 共有と制約](#5)  
 制作したプレゼンテーションファイルを共有する場合の注意事項を説明します。
 
-<a id="test" name="test">test</a>
+<a id="my-target" name="my-target">my-target</a>
 
 
 ---
