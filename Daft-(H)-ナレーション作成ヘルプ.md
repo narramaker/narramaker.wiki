@@ -1,5 +1,6 @@
 <a href="#user-content-my-target">ここへジャンプ（Chrome用）</a>
 <a href="#my-target">ここへジャンプ（他ブラウザ用）</a>
+<img src="https://google.com" alt="Google" style="height: 1em; vertical-align: middle;">
 
 <a id="index"/>
 # 📚 目次
