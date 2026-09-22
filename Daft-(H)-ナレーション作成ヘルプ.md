@@ -5,7 +5,7 @@
 <a id="index"/>
 # 📚 目次
 
-## [1. 準備](#1)  &nbsp;&nbsp;[<img width="16" src="https://github.com/user-attachments/assets/f16bb45b-889d-40f0-a45a-092769870f3a" />](#user-content-1)
+## [1. 準備](#1)  &nbsp;&nbsp;[<img height="26" alt="image" src="https://github.com/user-attachments/assets/262735b8-cba7-466c-8c8c-c201b194ddb1" />](#user-content-1)
 
 ナレーションつくりの準備を説明します。
 
