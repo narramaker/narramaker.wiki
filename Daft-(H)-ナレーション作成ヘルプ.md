@@ -151,7 +151,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 <a id="3"></a>
 # 3. 各種の調整
 
-## 3.1 🔣クローズドキャプションの長さ
+<h3>3.1 🔣クローズドキャプションの長さ</h3>
 
 <details>
 <summary>表示する</summary>
@@ -183,7 +183,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 ---
 </details>
 
-## 3.2 🔣読点「、」の調整
+### 3.2 🔣読点「、」の調整
 
 <details>
 <summary>表示する</summary>
@@ -196,7 +196,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 ---
 </details>
 
-## 3.3 🔣単語を列挙する際の読点「、」
+### 3.3 🔣単語を列挙する際の読点「、」
 
 <details>
 <summary>表示する</summary>
@@ -223,7 +223,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 ---
 </details>
 
-## 3.4 🔣音声の変更  
+### 3.4 🔣音声の変更  
 
 <details>
 <summary>表示する</summary>
@@ -249,7 +249,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 </details>
 
-## 3.5 🔣声の速さや音量を調整
+### 3.5 🔣声の速さや音量を調整
 
 <details>
 <summary>表示する</summary>
@@ -265,7 +265,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 </details>
 
-## 3.6 🔣読み上げの余白時間の調整
+### 3.6 🔣読み上げの余白時間の調整
 
 <details>
 <summary>表示する</summary>
@@ -297,7 +297,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 </details>
 
-## 3.7 🔣読み仮名の調整
+### 3.7 🔣読み仮名の調整
 
 <details>
 <summary>表示する</summary>
@@ -325,7 +325,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 </details>
 
-## 3.8 🔣アクセントの調整
+### 3.8 🔣アクセントの調整
 
 <details>
 <summary>表示する</summary>
@@ -344,7 +344,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 </details>
 
-## 3.9 🔣音声を作り直す
+### 3.9 🔣音声を作り直す
 
 <details>
 <summary>表示する</summary>
@@ -361,7 +361,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 </details>
 
-## 3.10 🔣クローズドキャプションの ON/OFF 設定
+### 3.10 🔣クローズドキャプションの ON/OFF 設定
 
 <details>
 <summary>表示する</summary>
