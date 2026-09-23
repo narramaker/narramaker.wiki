@@ -64,7 +64,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 > 詳細は、音声合成アプリのヘルプで確認することができます。  
 > なお、NarraMaker では各音声合成プリで共通する一部の項目だけサポートしています。
 
-[🔝TOP](#user-content-top)<br><br>
+[🔼TOP](#user-content-top)<br><br>
 
 
 
@@ -136,7 +136,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 >   - 大きなテキストの一部分だけを繰り返し視聴・調整したい  
 >   - 音声合成モデルや話速などの調整を色々試したい  
 
-[🔝TOP](#user-content-top)<br><br>
+[🔼TOP](#user-content-top)<br><br>
 
 <a id="user-content-3"></a>
 # 3. 各種の調整
@@ -195,7 +195,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 <br>
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 
 <details>
@@ -220,7 +220,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 <br>
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 
 <details>
@@ -272,7 +272,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 <br>
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 
 <details>
@@ -299,7 +299,7 @@ VOICEVOX の「ずんだもん」を指定しています。
 ```
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 
 <details>
@@ -315,7 +315,7 @@ VOICEVOX の「ずんだもん」を指定しています。
   ```
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 
 <details>
@@ -352,7 +352,7 @@ VOICEVOX の「ずんだもん」を指定しています。
 ```
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 
 <details>
@@ -383,7 +383,7 @@ VOICEVOX の「ずんだもん」を指定しています。
 ⚠️ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声の再生成必要があります。
 
 <br><br>
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 ---
 </details>
 
@@ -404,7 +404,7 @@ VOICEVOX の「ずんだもん」を指定しています。
 ⚠️ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声の再生成必要があります。
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 
 <details>
@@ -421,7 +421,7 @@ VOICEVOX の「ずんだもん」を指定しています。
 > <img width="622" height="98" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/6fda778b-32b6-4d1e-ba61-3cdfdf5223e5" />
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 
 <details>
@@ -455,7 +455,7 @@ NarraMaker基本設定を開いて、「クローズドキャプションを生�
 > <img width="400" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
 
 ---
-[🔝TOP](#user-content-top)<br><br>
+[🔼3章TOP](#user-content-3)<br><br>
 </details>
 <br>
 
@@ -488,7 +488,7 @@ NarraMaker基本設定を開いて、「クローズドキャプションを生�
 > **読み仮名構文「{表示テキスト|読み仮名}」**  
 > 読み仮名部分には、カタカナ・ひらがな以外に、漢字が入った普通のテキストを指定可能です。機能の実態としては、クローズドキャプションの表示テキストと、音声合成用のテキストを別々に指定しているだけなのです。 これを応用したのが上記の小技です。
 
-[🔝TOP](#user-content-top)<br><br>
+[🔼4章TOP](#user-content-4)<br><br>
 
 <a id="user-content-4.2"></a>
 ## 4.2 音声を反響させる（リバーブ/エコー）
@@ -532,7 +532,7 @@ NarraMaker基本設定を開いて、「クローズドキャプションを生�
 > [!NOTE]
 > - ずらし加減と音量調節がポイントです。
 
-[🔝TOP](#user-content-top)<br><br>
+[🔼4章TOP](#user-content-4)<br><br>
 
 <a id="user-content-4.3"></a>
 ## 4.3 複数の人が同時に話す・話を被せる
@@ -616,7 +616,7 @@ NarraMaker基本設定を開いて、「クローズドキャプションを生�
 > 寸劇以外の用途が思い浮かびません。  
 > 他の用途があれば narramaker@gmail.com までご連絡いただけると幸いです。
 
-[🔝TOP](#user-content-top)<br><br>
+[🔼4章TOP](#user-content-4)<br><br>
 
 <a id="user-content-5"></a>
 # 5. 制約事項
@@ -646,6 +646,8 @@ NarraMaker基本設定を開いて、「クローズドキャプションを生�
 > 3. **LTSC版 (長期サービスチャネル)**  
 > 企業・学校向けの 長期サポート が受けられる買い切り版です。NarraMaker に必要な機能が含まれていません。
 
+[🔼5章TOP](#user-content-5)<br><br>
+
 ## 5.2 ファイルの保存場所による制約
 NarraMaker は、プレゼンテーションファイルの保存場所に応じて、操作可否を判断しています。
 
@@ -663,6 +665,8 @@ NarraMaker は、プレゼンテーションファイルの保存場所に応じ
 > 2. 🚫**Teams / SharePoint 上のファイルには使用できません**  
 > Teams / SharePoint 上に保存されたプレゼンテーションファイルに対しては、NarraMaker のボタンを押しても操作を拒否します。 この環境では、編集したファイルの履歴が自動作成され、フォルダーの容量を圧迫することがあるためです。
 
+[🔼5章TOP](#user-content-5)<br><br>
+
 ## 5.3 読み取り専用ファイルでの制約
 読み取り専用のプレゼンテーションファイルでは、NarraMaker のほとんどの機能が使用できません。 一部の出力系機能は使用できます。  
 以下に、操作可能な機能を示します。
@@ -673,6 +677,8 @@ NarraMaker は、プレゼンテーションファイルの保存場所に応じ
 | リボン **[動画出力]**  | ✅可能
 | リボン **[出力]** メニューからの各種出力 | ✅可能
 | 上記以外 | 🚫使用不可
+
+[🔼5章TOP](#user-content-5)<br><br>
 
 ## 5.3 プレゼンテーションファイルの共有 (NarraMakerなし環境)
 
@@ -699,6 +705,8 @@ NarraMaker は、プレゼンテーションファイルの保存場所に応じ
 | | 音声オブジェクト *3 | 🚫削除・トリミング | スライドショー
 | | アニメーション *4 | 🚫変更・削除 | スライドショー
 
+[🔼5章TOP](#user-content-5)<br><br>
+
 ## 5.4 プレゼンテーションファイルの共有 (NarraMakerあり環境)
 
 制作したプレゼンテーションファイルを、NarraMaker および音声合成アプリが **《インストールされている》** コンピューター上で扱う場合の注意事項です。  制約・注意事項に絞って記載します。
@@ -723,5 +731,5 @@ NarraMaker は、プレゼンテーションファイルの保存場所に応じ
 
 
 
-[🔝TOP](#user-content-top)<br><br>
+[🔼TOP](#user-content-top)<br><br>
 
