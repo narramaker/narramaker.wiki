@@ -41,7 +41,6 @@ PowerPoint の **NarraMaker タブ** で操作します。
 4. 必要に応じて話速などのパラメーターを変更  
 5. 基本設定を **[保存]** する
 
-<br>
 <details>
 <summary>■参考画面</summary>
 
@@ -94,10 +93,12 @@ PowerPoint の **NarraMaker タブ** で操作します。
 
 - **[プレビュー]** を押下 または  
   **Shift+F5キー** でスライドショーを実行(※1)  
+
 <br>
 
 <details>
 <summary>■ 参考画面</summary>
+
 <br>
 
 > 💻リボン：**[スライドノート編集]**  
@@ -114,6 +115,7 @@ PowerPoint の **NarraMaker タブ** で操作します。
 > 💻リボン：**[プレビュー]**  
 > <img width="200" alt="ribbon_preview" src="https://github.com/user-attachments/assets/8e81ff19-125c-48be-bb0f-61ddeeabb298" />  
 </details>
+
 <br>
 
 > [!WARNING]  
@@ -151,55 +153,70 @@ PowerPoint の **NarraMaker タブ** で操作します。
 <a id="3"></a>
 # 3. 各種の調整
 
-<h3>3.1 🔣クローズドキャプションの長さ</h3>
-
 <details>
-<summary>表示する</summary>
+<summary>3.1 🔣クローズドキャプションの長さ</summary>
+
+---
 
 クローズドキャプションのテキストが長いと感じるときは、**[#ConcatSpeech]** を使って調整できます。また、**行中ポインター** を使用した場合もクローズドキャプションが調整されます。
 
 ### 3.1.1 **[#ConcatSpeech]** の使用例  
-  ```
-  [#ConcatSpeech]
-    音声合成アプリによっては、
-    合成された音声の
-    息継ぎや
-    イントネーションに
-    違いがあります。
-  [#EndConcatSpeech]
-  ```
+```
+[#ConcatSpeech]
+  音声合成アプリによっては、
+  合成された音声の
+  息継ぎや
+  イントネーションに
+  違いがあります。
+[#EndConcatSpeech]
+```
 
-  音声は一行の文として読み上げられ、クローズドキャプションは行単位で表示されます。  
-  ⚠️ **[#ConcatSpeech]** には、いくつかの制約があります。 [ディレクティブヘルプ]()を参照してください。
+- 音声は一行の文として読み上げられます。
+- クローズドキャプションは行単位で表示されます。  
 
-<br><br>
+> ⚠️ **[#ConcatSpeech]** には、いくつかの制約があります。  
+> 　　[ディレクティブヘルプ](https://github.com/narramaker/narramaker/wiki/(H)-NarraMaker-%E3%83%98%E3%83%AB%E3%83%97)を参照してください。
+
 ---
+
 ### 3.1.2 行中ポインター の使用例  
-  ```
-  合成された音声の[#P]息継ぎや[#P]イントネーションは、[#P]音声合成アプリによって[#P]違いがあります。
-  ```
-  [#P]はモーションポインターのディレクティブで、行の途中にいれた[#P]を行中ポインターと呼びます。行中ポインターはクローズドキャプションの区切りになります。
+```
+合成された音声の[#P]息継ぎや[#P]イントネーションは、[#P]音声合成アプリによって[#P]違いがあります。
+```
+[#P]はモーションポインターのディレクティブで、行の途中にいれた[#P]を行中ポインターと呼びます。行中ポインターはクローズドキャプションの区切りになります。
+
+<br>
 
 ---
 </details>
 
-### 3.2 🔣読点「、」の調整
-
 <details>
-<summary>表示する</summary>
+<summary>3.2 🔣読点「、」の調整</summary>
+
+---
 
 息継ぎの有無やタイミングに違和感を持ったら、読点「、」の有無・位置を調整します。  
 
-- いったん読点「、」を全部抜いて聴いてみる。
-- 必要な個所に読点「、」を入れる。
-<br><br>
+1. いったん読点「、」を全部抜いて視聴します。  
+2. 発話の区切りが欲しい個所に読点「、」を入れて視聴します。  
+3. (限界はありますが) ちょうど良いところまで繰り返します。
+<br>
+
+> [!TIP]  
+> **音声合成アプリ** の画面で音声合成と視聴を行うと効率的です。  
+> 
+> >💻 音声合成アプリ [読み方アクセント辞書]  
+> > <img width="300" alt="image" src="https://github.com/user-attachments/assets/5b8f17fe-bf5f-4854-991f-0d9fd978920a" /><br>
+
+<br>
+
 ---
 </details>
 
-### 3.3 🔣単語を列挙する際の読点「、」
-
 <details>
-<summary>表示する</summary>
+<summary>3.3 🔣単語を列挙する際の読点「、」</summary>
+
+---
 
 「赤、青、黄色」のように単語を列挙する文は、読点「、」が多くなりがちです。そのまま読ませると、間が多くて気になることがあります。
 
@@ -223,10 +240,10 @@ PowerPoint の **NarraMaker タブ** で操作します。
 ---
 </details>
 
-### 3.4 🔣音声の変更  
-
 <details>
-<summary>表示する</summary>
+<summary>3.4 🔣音声の変更  </summary>
+
+---
 
 ナレーションの途中で音声を変えたい場合は、[#Speaker] ディレクティブを使用します。音声合成アプリも変更する場合は [#Engine] または [#Port] を使用します。
 
@@ -243,32 +260,29 @@ PowerPoint の **NarraMaker タブ** で操作します。
   基本設定で指定したデフォルトのエンジンと音声に戻します。
   
   ```
-<br>
 
 ---
 
 </details>
 
-### 3.5 🔣声の速さや音量を調整
-
 <details>
-<summary>表示する</summary>
+<summary>3.5 🔣声の速さや音量を調整</summary>
+
+---
 
   ```
   [#Volume:音量]
   [#Speed:速さ]
   ```
 
-<br>
-
 ---
 
 </details>
 
-### 3.6 🔣読み上げの余白時間の調整
-
 <details>
-<summary>表示する</summary>
+<summary>3.6 🔣読み上げの余白時間の調整</summary>
+
+---
 
 文と文の間で、息継ぎが無いように聞こえる場合は、無音時間を調整します。  
 ### 3.6.1 **[#PreGap][#PostGap]**  
@@ -291,16 +305,15 @@ PowerPoint の **NarraMaker タブ** で操作します。
 [#Quiet:3]
 とにかく絶句したのです。
 ```
-<br>
 
 ---
 
 </details>
 
-### 3.7 🔣読み仮名の調整
-
 <details>
-<summary>表示する</summary>
+<summary>3.7 🔣読み仮名の調整</summary>
+
+---
 
 音声合成アプリが意図通りに単語を読まない場合は、読み仮名を指定しましょう。 スライドノート内で音読み仮名を指定する方法と、音声合成アプリの辞書を使う方法があります。
 
@@ -319,16 +332,16 @@ PowerPoint の **NarraMaker タブ** で操作します。
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/5474f1c1-33c6-474e-9506-878dbca9cea6" /> 
 
 ❗ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
-<br>
+
+<br><br>
 
 ---
-
 </details>
 
-### 3.8 🔣アクセントの調整
-
 <details>
-<summary>表示する</summary>
+<summary>3.8 🔣アクセントの調整</summary>
+
+---
 
 単語のイントネーションに違和感がある場合は、音声合成アプリの **読み方＆アクセント辞書** に単語を登録してアクセントを調整します。
 
@@ -338,16 +351,15 @@ PowerPoint の **NarraMaker タブ** で操作します。
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/17de8dff-cec6-4ae6-87e4-ee7f8b6d3b90" />
 
 ❗ **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。
-<br>
 
 ---
 
 </details>
 
-### 3.9 🔣音声を作り直す
-
 <details>
-<summary>表示する</summary>
+<summary>3.9 🔣音声を作り直す</summary>
+
+---
 
 **読み方＆アクセント辞書**を変更した後は、その単語を使っているスライドの音声を作り直す必要があります。  
 
@@ -355,16 +367,14 @@ PowerPoint の **NarraMaker タブ** で操作します。
 > 💻リボン：**[音声合成]**  
 > <img width="622" height="98" alt="ribbon_generate_audio" src="https://github.com/user-attachments/assets/6fda778b-32b6-4d1e-ba61-3cdfdf5223e5" />
 
-<br>
-
 ---
 
 </details>
 
-### 3.10 🔣クローズドキャプションの ON/OFF 設定
-
 <details>
-<summary>表示する</summary>
+<summary>3.10 🔣クローズドキャプションの ON/OFF 設定</summary>
+
+---
 
 クローズドキャプションは、プレゼンテーションファイル全体で ON/OFF する方法と、スライドノート内で局所的に ON/OFF することができます。
 
@@ -387,14 +397,13 @@ NarraMaker基本設定を開いて、「クローズドキャプションを生�
 > 💻NarraMaker 基本設定  
 > <img width="400" alt="image" src="https://github.com/user-attachments/assets/60966eb2-b3ce-447d-a629-1c35cc3d0642" />
 
-<br>
-
 ---
 
 </details>
 
 <br><br>
 [目次に戻る](#user-content-index)
+
 <br><br>
 <a id="4"></a>
 # 4. ナレーション小技
