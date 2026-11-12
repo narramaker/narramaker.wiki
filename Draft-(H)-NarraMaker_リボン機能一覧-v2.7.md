@@ -7,7 +7,7 @@ NarraMaker のリボンにあるメニュー・ボタンの目的と、利用で
 記載内容はリボン定義と VBA ソースの表示名・ツールチップをもとにしています。実行条件や処理の詳細が明示されていない箇所は、断定を避けています。
 
 ## リボン機能一覧
-<img height="90" alt="image" src="https://github.com/user-attachments/assets/f12e9b65-8ef2-4fc2-af91-82e1c2a08802" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/f12e9b65-8ef2-4fc2-af91-82e1c2a08802" />
 
 
 ### システム
