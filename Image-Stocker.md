@@ -1,3 +1,6 @@
+
+<img width="735" height="735" alt="image" src="https://github.com/user-attachments/assets/c5379874-634d-41f4-8707-66a5221829e9" />
+
 <img width="622" height="98" alt="ribbon_add_pointer" src="https://github.com/user-attachments/assets/ba8323f4-833c-4b7d-be01-9c2301e8b0c7" />
 <img width="622" height="98" alt="ribbon_cancellation_pointer" src="https://github.com/user-attachments/assets/1c64b8a5-cbeb-41f8-8723-d70ab2ce05f8" />
 <br><br>
